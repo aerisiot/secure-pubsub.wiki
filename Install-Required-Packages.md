@@ -77,7 +77,7 @@ $ curl https://github.com/aerisiot/secure-pubsub/blob/master/securePubNub.js
 
 ## Network Utilities
 
-Finally, install network utilities that the collector client will use to manage the cellular modem:
+Finally, install network utilities used by the collector client to manage the cellular modem:
 
 ```sh
 $ sudo apt-get network-manager usb-modeswitch modemmanager
