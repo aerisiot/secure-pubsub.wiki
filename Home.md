@@ -7,3 +7,5 @@ Main components:
 * ZTE MF 691 modem
 * Aeris NEO 2G/3G SIM card
 * PubNub
+
+[[https://github.com/aerisiot/secure-pubsub/blob/master/docs/images/pi_setup.png]]
