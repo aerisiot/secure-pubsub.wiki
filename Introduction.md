@@ -5,7 +5,6 @@ The Raspberry Pi is a series of sub $50 single-board computers developed by the 
 
 ## What is PubNub?
 PubNub is a popular realtime stream service. It operates a global Data Stream Network (DSN) and offers its product as infrastructure-as-a-service (IaaS). It uses a Publish/Subscribe model for realtime data streaming. In this project we will use PubNub to facilitate the publication and subscription of Wi-Fi signal strength collected by the Pi.  
-[[https://github.com/aerisiot/secure-pubsub/blob/master/docs/images/pubnub_logo.png]]
 
 ## Which IoT Connectivity?
 There are many IoT connectivity technologies available. Below is a quick comparison of the most popular ones.
@@ -21,4 +20,5 @@ There are many IoT connectivity technologies available. Below is a quick compari
 |Hardware cost|Med|High|Low|Low|Low
 
 We use Aeris cellular connectivity in this project to bootstrap PubNub API keys before publishing data to the Cloud. This example demonstrates how to remotely configure a device for cloud communication without the need to write any server-side software.
+
 [[https://github.com/aerisiot/secure-pubsub/blob/master/docs/images/aeris-neo.jpg]]
