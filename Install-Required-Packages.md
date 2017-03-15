@@ -1,6 +1,10 @@
 **DONOT** plugin your cellular modem yet. Install all required packages through the WiFi or the Ethernet connection on your Pi to avoid unnecessary cellular charges.
 
-[NodeJS](#NodeJS)
+* [NodeJS](#NodeJS)
+* [NPM](#NPM)
+* [PubNub NodeJS SDK](#PubNub)
+* [Data Collector](*Data)
+* [Network Utilities](*Network)
 
 ## NodeJS
 
@@ -27,4 +31,44 @@ We can check the version installed:
 ```sh
 $ node --version
 v6.10.0
+```
+
+## NPM
+
+Install the Node Package Manager so we can use it later to download required NodeJS packages to use PubNub:
+
+```sh
+$ sudo apt-get install npm
+```
+
+Check the NPM version installed:
+
+```sh
+$ npm --version
+3.10.10
+```
+
+## PubNub NodeJS SDK
+
+Create a new directory and install the PubNub SDK under that directory:
+```sh
+$ mkdir piday
+$ cd piday
+$ npm install pubnub 
+```
+
+## Data Collector
+
+Download our collector client from Github:
+
+```sh
+$ curl https://github.com/aerisiot/secure-pubsub/blob/master/securePubNub.js
+```
+
+## Network Utilities
+
+Finally, install network utilities that the collector client will use to manage the cellular modem:
+
+```sh
+$ sudo apt-get network-manager usb-modeswitch modemmanager
 ```
