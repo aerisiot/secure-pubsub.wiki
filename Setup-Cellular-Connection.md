@@ -115,6 +115,8 @@ usb0      Link encap:Ethernet  HWaddr 02:9e:70:78:07:9c
           RX bytes:3698 (3.6 KiB)  TX bytes:11400 (11.1 KiB)
 
 ```
-Note the IP address next to "inet addr:" in the output. It should mach the IP address in the Aeris portal.
+Note the IP address next to "inet addr:" in the output. It should mach the IP address in the Aeris portal:
+
+[[https://github.com/aerisiot/secure-pubsub/blob/master/docs/images/check_ip.png]]
 
 That's all for setting up the cellular connection!
