@@ -14,6 +14,10 @@ publish success:  { error: false,
 
 ```
 
-You can view the content published by the data collector in the PubNub console.
+You can see the data sent from the Pi in PubNub's debug console. Go to the [debug console](https://www.pubnub.com/console), enter PiCpu in the channel name field. Alternatively, you can enter PiFi in the channel name field. 
 
-(image)
+Next, enter the publish and subscribe key generated at the step above.
+
+Finally, go back to your Pi and run the securePubNub.js on your terminal. Then you should see the message from the PiCpu or PiWi in the messages section:
+
+[[https://github.com/aerisiot/secure-pubsub/blob/master/docs/images/pubnub_monitor_channel.png]]
