@@ -8,6 +8,6 @@
 
 [[Setup Cellular Connection]]
 
-[[Bootstrap API Keys]]
-
 [[Publishing Data to Cloud]]
+* [[Create a PubNub Account]]
+* [[Bootstrap API Keys on the Pi]]
