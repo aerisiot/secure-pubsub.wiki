@@ -1,5 +1,7 @@
 Go to the [PubNub home page](https://www.pubnub.com) to setup an account.
 
-Login to your account and note the API keys.
+Once you own your login credential, create a new app for your project:
 
-(image)
+[[https://github.com/aerisiot/secure-pubsub/blob/master/docs/images/pubnub_keys.png]]
+
+Note down the "Publish Key" and the "Subscribe Key". You will use them in the next step.
