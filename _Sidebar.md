@@ -8,8 +8,6 @@
 
 [[Setup Cellular Connection]]
 
-[[Setup NodeJS]]
-
 [[Bootstrap API Keys]]
 
 [[Publishing Data to Cloud]]
