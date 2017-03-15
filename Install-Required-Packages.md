@@ -35,6 +35,8 @@ $ node --version
 v6.10.0
 ```
 
+<a name="NPM"/>
+
 ## NPM
 
 Install the Node Package Manager so we can use it later to download required NodeJS packages to use PubNub:
@@ -50,6 +52,8 @@ $ npm --version
 3.10.10
 ```
 
+<a name="PubNub"/>
+
 ## PubNub NodeJS SDK
 
 Create a new directory and install the PubNub SDK under that directory:
@@ -59,6 +63,8 @@ $ cd piday
 $ npm install pubnub 
 ```
 
+<a name="Data"/>
+
 ## Data Collector
 
 Download our collector client from Github:
@@ -66,6 +72,8 @@ Download our collector client from Github:
 ```sh
 $ curl https://github.com/aerisiot/secure-pubsub/blob/master/securePubNub.js
 ```
+
+<a name="Network"/>
 
 ## Network Utilities
 
