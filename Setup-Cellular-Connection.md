@@ -89,8 +89,9 @@ $ sudo mmcli -L
 Found 1 modems:
         /org/freedesktop/ModemManager1/Modem/5 [T-Mobile] MF691
 ```
+This output shows that the Modem Manager has found the modem at interface "5". You will use that interface number in the next command to connect to the cellular network.
 
-Then, locate the APN, e.g. "neo.iot.net", from the Aeris portal and use that APN to connect to the Aeris network:
+Locate the APN, e.g. "neo.iot.net", from the Aeris portal and use that APN to connect to the Aeris network:
 
 ```d
 $ sudo mmcli -m 5 --simple-connect="apn=neo.iot.net"
