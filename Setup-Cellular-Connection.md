@@ -47,6 +47,8 @@ Now we are ready to proceed to set up the cellular connection.
 
 Follow the [SIM activation process](http://neo.aeris.com/support/get-started/get-started-overview/) from Aeris to complete the SIM activation. Then note down the ICCID of your SIM card. You will need this ICCID later in other steps in this tutorial.
 
+When you are still in the Aeris portal, note down the APN assigned for your SIM. It is "neo.iot.net" for this project.
+
 Finally, install the SIM card into the modem after your SIM is successfully activated in the Aeris portal.
 
 <a name="modem"/>
@@ -78,3 +80,38 @@ It is not unusual for the modem to be connected with 2 tty devices. Any one will
 <a name="cellular"/>
 
 ## Connect to the Aeris Cellular Network
+
+Among many cellular setup utilities, Modem Manager is one of those simpler ones that make the entire process a snap. First, let the Modem Manager auto detect the modem:
+
+```d
+$ sudo mmcli -L
+
+Found 1 modems:
+        /org/freedesktop/ModemManager1/Modem/5 [T-Mobile] MF691
+```
+
+Then, locate the APN, e.g. "neo.iot.net", from the Aeris portal and use that APN to connect to the Aeris network:
+
+```d
+$ sudo mmcli -m 5 --simple-connect="apn=neo.iot.net"
+successfully connected the modem
+```
+
+Now you can check that the modem has acquired an IP from the Aeris network:
+
+```d
+$ ifconfig
+
+usb0      Link encap:Ethernet  HWaddr 02:9e:70:78:07:9c
+          inet addr:10.136.181.51  Bcast:10.136.181.255  Mask:255.255.255.0
+          inet6 addr: fe80::e828:46ce:a99d:13b2/64 Scope:Link
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:34 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:70 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000
+          RX bytes:3698 (3.6 KiB)  TX bytes:11400 (11.1 KiB)
+
+```
+Note the IP address next to "inet addr:" in the output. It should mach the IP address in the Aeris portal.
+
+That's all for setting up the cellular connection!
