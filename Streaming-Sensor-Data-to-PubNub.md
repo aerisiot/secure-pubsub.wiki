@@ -1,7 +1,7 @@
 In a Pi terminal window, go to the directory under which you downloaded "securePubNub.js" file. Then, run the command like the following:
 
 ```sh
-$ node pn.js
+$ node securePubNub.js
 publishing: [object Object]
 Listening to channel events.
 publish success:  { error: false,
