@@ -4,6 +4,8 @@
 
 [[Install OS]]
 
+[[Install Required Packages]]
+
 [[Setup Cellular Connection]]
 
 [[Setup NodeJS]]
