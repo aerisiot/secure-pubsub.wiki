@@ -3,8 +3,8 @@
 * [NodeJS](#NodeJS)
 * [NPM](#NPM)
 * [PubNub NodeJS SDK](#PubNub)
-* [Data Collector](*Data)
-* [Network Utilities](*Network)
+* [Data Collector](#Data)
+* [Network Utilities](#Network)
 
 <a name="NodeJS"/>
 
