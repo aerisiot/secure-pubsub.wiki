@@ -9,5 +9,3 @@ Main components:
 * PubNub
 
 [[https://github.com/aerisiot/secure-pubsub/blob/master/docs/images/pi_setup.png]]
-
-[>>Introduction](*Introduction)
