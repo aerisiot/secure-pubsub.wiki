@@ -1,15 +1,18 @@
 ## What is Raspberry Pi?
-Engineering > Introduction > Raspberry-Pi-3-top-down-web.jpg
+
 The Raspberry Pi is a series of sub $50 single-board computers developed by the Raspberry Pi Foundation to promote the teaching of basic computer science in schools and in developing countries. Despite being originally developed as an education tool, it quickly gained popularity and widely used  for interesting hobbyist projects and prototyping IoT applications. In this project, we will use Raspberry's on-board Wi-Fi chip to collect Wi-Fi information and then publish to PubNub via cellular connectivity.
+
+(Engineering > Introduction > Raspberry-Pi-3-top-down-web.jpg)
 
 ## What is PubNub?
 PubNub is a popular realtime stream service. It operates a global Data Stream Network (DSN) and offers its product as infrastructure-as-a-service (IaaS). It uses a Publish/Subscribe model for realtime data streaming. In this project we will use PubNub to facilitate the publication and subscription of Wi-Fi signal strength collected by the Pi.  
-Engineering > Introduction > StreamController.png
+
+(Engineering > Introduction > StreamController.png)
 
 ## Which IoT Connectivity?
 There are many IoT connectivity technologies available. Below is a quick comparison of the most popular ones.
 
-||Cellular (2G/3G) |	Cellular (LTE)|	Wi-Fi|Bluetooth|ZigBee
+| |Cellular (2G/3G) |	Cellular (LTE)|	Wi-Fi|Bluetooth|ZigBee
 |-|-----------------|---------------|------|---------|------
 |Coverage|Global/ wide area|Global/ wide area|local|local|local
 |Data rate|Med|High|High|Mid|Low
