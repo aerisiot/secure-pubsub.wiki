@@ -14,3 +14,5 @@ You can [order](http://neo.aeris.com) a Aeris Neo SIM online. This low-cost SIM 
 
 ### PubNub Account
 You need to register a PubNub account for this project.
+
+[[>>Install OS | Install OS]]
