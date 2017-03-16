@@ -10,4 +10,6 @@ The SMS text should be in the following format:
 
 This SMS text will be stored in the cellular modem connected to the Pi and later be retrieved by our data connector for publishing sensor data to PubNub.
 
+For a production system, the SMS can be sent using the [AerFrame API](http://neo.aeris.com/support/accessing-the-aeris-network/send-receive-sms-api/).
+
 [[>>Streaming Sensor Data to PubNub | Streaming Sensor Data to PubNub]]
