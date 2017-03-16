@@ -82,3 +82,5 @@ Finally, install network utilities used by the collector client to manage the ce
 ```sh
 $ sudo apt-get network-manager usb-modeswitch modemmanager
 ```
+
+[[>>Setup Cellular Connection | Setup Cellular Connection]]
