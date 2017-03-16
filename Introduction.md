@@ -22,3 +22,5 @@ There are many IoT connectivity technologies available. Below is a quick compari
 We use Aeris cellular connectivity in this project to bootstrap PubNub API keys before publishing data to the Cloud. This example demonstrates how to remotely configure a device for cloud communication without the need to write any server-side software.
 
 [[https://github.com/aerisiot/secure-pubsub/blob/master/docs/images/aeris-neo.jpg]]
+
+[[>>Getting Started | Getting Started]]
