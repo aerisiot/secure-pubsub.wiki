@@ -9,3 +9,5 @@ The SMS text should be in the following format:
 ```
 
 This SMS text will be stored in the cellular modem connected to the Pi and later be retrieved by our data connector for publishing sensor data to PubNub.
+
+[[>>Streaming Sensor Data to PubNub | Streaming Sensor Data to PubNub]]
