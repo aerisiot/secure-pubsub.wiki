@@ -120,3 +120,5 @@ Note the IP address next to "inet addr:" in the output. It should mach the IP ad
 [[https://github.com/aerisiot/secure-pubsub/blob/master/docs/images/check_ip.png]]
 
 That's all for setting up the cellular connection!
+
+[[>>Publishing Data to Cloud | Publishing Data to Cloud]]
