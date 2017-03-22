@@ -1,6 +1,6 @@
 Welcome to the secure-pubsub wiki!
 
-## What Are We Solving?
+## What Problem Are We Solving?
 
 To make a device communicate securely with a cloud service, it is common to use secrete credentials such as passwords or API keys in a device client. But because IoT devices typically don't require human interaction to operate, IoT developers face the challenge of how to distribute those secretes to a device. Sometimes, a manufacturing process is employed to send the secretes to a device by a cable or by a secure communication channel inside a factory. This process is inflexible and difficult to scale. Another way to deliver a secrete to a device is over the air (OTA) through a secure cellular network. This OTA method has the advantage of significantly reducing the cost of secure key distribution by allowing an IoT developer to apply the same light-weight distribution method to development, manufacturing and deployment.
 
